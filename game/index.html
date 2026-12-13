@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>LUMEN — Keeper of the Living Maze</title>
+<style>
+  html,body{margin:0;padding:0;background:#04161d;height:100%;overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center;
+       background:radial-gradient(1200px 700px at 50% 38%,#0a2e3a 0%,#04161d 70%)}
+  canvas{box-shadow:0 24px 80px rgba(0,0,0,.65),0 0 0 1px #175263;border-radius:10px}
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script src="src/maze-generator.js"></script>
+<script src="src/world-and-levels.js"></script>
+<script src="src/sound-synth.js"></script>
+<script src="src/render-maze.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
